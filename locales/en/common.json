@@ -1,1 +1,164 @@
-{"aboutText": "Tumble is a two-person roastery. We buy small lots from farmers we know by name, roast in 12 kg batches, and ship within 48 hours of the roast so the coffee reaches you at its peak.", "aboutTitle": "Roasted slow, in small batches", "addToCart": "Add to cart", "added": "Added!", "address": "Street address", "backToCart": "Back to cart", "bag1": "1 bag", "bag2": "2 bags", "bag3": "3 bags", "bagsLabel": "Bags per delivery", "brand": "TUMBLE", "brandTag": "coffee roastery", "cart": "Cart", "cartBrowse": "Browse coffees", "cartEmpty": "Your cart is empty. Add a bag and it will tumble in here.", "cartTitle": "Your cart", "checkout": "Checkout", "checkoutNote": "Demo only — no payment is taken and nothing is shipped.", "checkoutTitle": "Demo checkout", "city": "City", "clearSearch": "Clear search", "close": "Close", "continueShopping": "Continue shopping", "demoLabel": "Demo", "email": "Email", "errAddress": "Please enter your street address.", "errCity": "Please enter your city.", "errEmail": "Please enter a valid email address.", "errName": "Please enter your name.", "filterAll": "All coffees", "filterBlend": "Blends", "filterSingle": "Single origins", "footerNote": "TUMBLE is a demo coffee roastery. All prices are demo prices, no payment is taken, and nothing is shipped.", "footerRights": "All visuals are drawn with CSS and SVG. No photos were used.", "footerSource": "An original rebuild inspired by the SmartDuke reel “Fable 5.2 + one prompt = ☕” — the Tumble coffee roastery. The reel was only viewable as a cover frame, so this is a faithful interpretation of a coffee roastery site. No source code or assets were copied.", "free": "Free", "freqBiweekly": "Every 2 weeks", "freqLabel": "How often", "freqMonthly": "Monthly", "freqWeekly": "Weekly", "grindEspresso": "Espresso", "grindFilter": "Filter", "grindFrench": "French press", "grindLabel": "Grind", "grindWhole": "Whole bean", "guideStep": "Step", "guideSub": "A pour-over in six calm steps. Tap a step to see its detail and timing.", "guideTitle": "The pour-over guide", "heroCtaGuide": "Brew guide", "heroCtaShop": "Shop the beans", "heroEyebrow": "Small-batch roastery · Est. 2021", "heroSub": "Twelve-kilo batches, roasted slow and shipped within 48 hours. Pick a roast level and watch the beans — and the tasting notes — change.", "heroTitle": "Coffee that tumbles from light to dark", "name": "Full name", "nextStep": "Next step", "noteCaramel": "Caramel", "noteCitrus": "Citrus", "noteCocoa": "Cocoa", "noteDarkChoc": "Dark chocolate", "noteFloral": "Floral", "noteSmoky": "Smoky", "notesLabel": "Tasting notes", "orderDone": "Order placed!", "orderNumber": "Demo order number", "orderThanks": "Thank you — this is a demo, so nothing will be charged or shipped. Your order number is below.", "originLabel": "Origin", "perBag": "per bag", "perDelivery": "per delivery", "placeOrder": "Place demo order", "prevStep": "Previous", "prodBrazil": "Brazil Cerrado", "prodBrazilDesc": "Low-acid and nutty, the everyday workhorse. Roasts deep and sweet.", "prodColombia": "Colombia Huila", "prodColombiaDesc": "Balanced and honeyed, with a clean red-apple finish.", "prodDecaf": "Colombia Decaf", "prodDecafDesc": "Sugarcane-processed decaf — all the sweetness, none of the jitters.", "prodEthiopia": "Ethiopia Yirgacheffe", "prodEthiopiaDesc": "Bright and floral, with bergamot and stone fruit in the cup.", "prodHouse": "Tumble House Blend", "prodHouseDesc": "Our signature blend — Brazil and Colombia, built for milk and mornings.", "prodKenya": "Kenya AA Nyeri", "prodKenyaDesc": "Juicy blackcurrant and grapefruit. The loudest coffee on the shelf.", "qtyLabel": "Quantity", "remove": "Remove", "roastDark": "Dark", "roastDarkDesc": "Bold and smoky. Low acidity, heavy body — made for milk and French press.", "roastLabel": "Roast level", "roastLight": "Light", "roastLightDesc": "Bright and delicate. The origin shines — floral, fruity, tea-like.", "roastMedium": "Medium", "roastMediumDesc": "Sweet and balanced. Caramel body with a gentle cocoa finish.", "roastSub": "One bean, three roasts. Switch the level and the bag, the cup and the notes all change with it.", "roastTitle": "Pick your roast", "searchNoResults": "No coffees match that search.", "searchPlaceholder": "Search coffees…", "shipping": "Shipping", "shopSub": "Six bags, roasted to order. Choose your grind — every bag ships within 48 hours of roasting.", "shopTitle": "The beans", "step1Detail": "Fold the paper filter into the dripper and rinse it with hot water. This removes the paper taste and warms the brewer. Discard the rinse water.", "step1Time": "0:30", "step1Title": "Rinse the filter", "step2Detail": "Add 15 g of coffee, then pour 45 g of water just off the boil in slow spirals. Let the grounds swell and release gas — this is the bloom.", "step2Time": "0:45", "step2Title": "Bloom the grounds", "step3Detail": "Pour in slow circles up to 150 g of water. Keep the stream steady and the slurry evenly wet.", "step3Time": "1:00", "step3Title": "First pour", "step4Detail": "Top up to 250 g of water with a second gentle pour. The bed should stay flat and the water level even.", "step4Time": "1:30", "step4Title": "Second pour", "step5Detail": "Let the water draw down through the bed. The stream should finish in a thin, steady drip — if it stalls, grind coarser next time.", "step5Time": "2:00", "step5Title": "Drawdown", "step6Detail": "Give the server a gentle swirl to mix the layers, pour into your favourite cup, and taste it as it cools.", "step6Time": "0:30", "step6Title": "Swirl & enjoy", "subAdd": "Add subscription to cart", "subDiscount": "subscription saving", "subPerDelivery": "per delivery", "subPrice": "Your price", "subSub": "Fresh beans on a schedule, at a subscriber price. Pick a frequency and a bag count — the price updates live.", "subSummary": "Tumble House Blend subscription", "subTitle": "Never run out", "subtotal": "Subtotal", "total": "Total"}
+{
+  "nav": {
+    "links": [
+      "Coffee",
+      "Roastery",
+      "Visit"
+    ],
+    "cta": "Order beans",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "kicker": "Roastery and bar · Zamalek",
+    "title": "Roasted Tuesday, brewed Wednesday.",
+    "subtitle": "Tumble roasts 40 kg a week on a 5 kg drum, rests it four days, and serves it as filter, espresso or cold brew. If a bag is older than three weeks we do not sell it.",
+    "meta": [
+      "Open 08:00 – 20:00",
+      "40 kg a week",
+      "Four origins"
+    ],
+    "cta": "See the beans",
+    "photoAlt": "Coffee beans tumbling in a drum roaster"
+  },
+  "marquee": {
+    "items": [
+      "Roasted Tuesday",
+      "Rested four days",
+      "40 kg a week",
+      "Four origins",
+      "Zamalek"
+    ]
+  },
+  "menu": {
+    "eyebrow": "The bar",
+    "title": "Six drinks, done properly",
+    "intro": "One espresso recipe, one filter recipe, and a grinder we calibrate twice a day.",
+    "items": [
+      {
+        "name": "Filter",
+        "desc": "V60, 15 g to 250 ml, single origin of the week.",
+        "price": "EGP 95"
+      },
+      {
+        "name": "Espresso",
+        "desc": "18 g in, 40 g out, 28 seconds.",
+        "price": "EGP 70"
+      },
+      {
+        "name": "Flat white",
+        "desc": "Double ristretto, 160 ml milk.",
+        "price": "EGP 110"
+      },
+      {
+        "name": "Cold brew",
+        "desc": "18 hours, served over one big cube.",
+        "price": "EGP 105"
+      },
+      {
+        "name": "Cortado",
+        "desc": "Equal parts, no foam.",
+        "price": "EGP 85"
+      },
+      {
+        "name": "Beans, 250 g",
+        "desc": "Whole or ground, roasted this week.",
+        "price": "EGP 380"
+      }
+    ],
+    "note": "Oat milk is 15. No syrups, no frappé."
+  },
+  "story": {
+    "eyebrow": "The roastery",
+    "title": "A 5 kg drum in the back of the bar",
+    "body": "The roaster sits behind the bar, which means you can watch Tuesday's batch while drinking last week's. It also means the whole street smells of coffee on Tuesdays.",
+    "body2": "We buy four origins a year, direct from two importers, and roast one profile each. When a lot is gone it is gone until the next harvest.",
+    "signature": "Yasmin Adel",
+    "role": "Roaster",
+    "photoAlt": "A roaster checking beans by colour under a lamp",
+    "caption": "Tuesday roast, 09:20"
+  },
+  "gallery": {
+    "eyebrow": "The room",
+    "title": "A bar, a bench and a drum roaster",
+    "items": [
+      {
+        "caption": "The bar"
+      },
+      {
+        "caption": "The drum"
+      },
+      {
+        "caption": "Cupping table"
+      },
+      {
+        "caption": "The bench"
+      }
+    ]
+  },
+  "visit": {
+    "eyebrow": "Find us",
+    "title": "26 Brazil Street, Zamalek",
+    "addressLabel": "Address",
+    "address": "26 Brazil St, Zamalek, Cairo",
+    "hoursLabel": "Hours",
+    "hours": [
+      {
+        "day": "Sunday – Thursday",
+        "time": "08:00 – 20:00"
+      },
+      {
+        "day": "Friday – Saturday",
+        "time": "09:00 – 21:00"
+      },
+      {
+        "day": "Roasting",
+        "time": "Tuesdays"
+      }
+    ],
+    "phoneLabel": "Phone",
+    "phone": "+20 2 2735 4419",
+    "note": "No laptops after 17:00. Cupping is open to anyone on Saturdays at 11:00."
+  },
+  "reserve": {
+    "eyebrow": "Beans",
+    "title": "A subscription that follows the roast",
+    "body": "250 g every second Tuesday, ground how you brew. Pause any week, cancel any time.",
+    "note": "Cairo delivery the same day. Elsewhere in Egypt, two days."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Grind and delivery area",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Whole bean, Zamalek",
+    "submit": "Start the subscription",
+    "success": "Subscribed. First bag goes out with Tuesday's roast.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Tumble is a roastery and coffee bar in Zamalek: 40 kg a week on a 5 kg drum, rested four days, sold within three weeks.",
+    "links": [
+      "Coffee",
+      "Roastery",
+      "Visit",
+      "Instagram"
+    ],
+    "copyright": "© 2026 Tumble, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "TUMBLE — Roasted Tuesday, brewed Wednesday.",
+    "description": "Tumble roasts 40 kg a week on a 5 kg drum, rests it four days, and serves it as filter, espresso or cold brew. If a bag is older than three weeks we do not sell it."
+  }
+}
